@@ -1,0 +1,9 @@
+Kamu builder entry make.fun. Bounty: Cold Email Formula Any Sales Team Can Send, slug u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde, ENTRY 2 (entries_made=1, can_submit true, deadline 2026-12-17T23:10:00Z / 18 Des 06:10 WIB). Entry1 ronde belum terlihat; entry2 formula BERBEDA lebih kuat, bukan variasi kata. JANGAN buka direktori entry lama.
+
+Ikuti ~/AGENTS.md + ~/MEMORY.md + guide Bagian 7.
+1. Requirements+deskripsi+brief juri via makefun-api.mjs. Cek repo_url vs source; repo baru hanya GitHub-backed.
+2. Leaderboard zona bayar: struktur formula terbayar, sudut, panjang, klaster mayoritas, rank/score terbayar terbawah.
+3. Minimal 6 draf sudut berbeda, rank-drafts.py, pilih terkuat+paling beda. Patuhi format persis bounty (template/variabel/batas kata).
+4. Kit FRESH ~/workspace/makefun/coldemail-e2-0358-kit, entry BARU ~/workspace/makefun/coldemail-e2-0358. Flag→rebuild nol.
+5. main.py entry.txt persis $MAKEFUN_OUTPUT_DIR, prompt.txt, README badge bila perlu. Tulis→jalanin→EDIT→jalanin→commit. GitHub-backed repo+About+push; source tanpa repo.
+6. JANGAN submit. Handoff: dir, judul, teks persis, repo/commit, zona bayar, rank, verifikasi+guard PASS. Tanpa secret.
